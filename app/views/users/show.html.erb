@@ -1,0 +1,15 @@
+<h1>Profil de <%= @user.first_name %> <%= @user.last_name %></h1>
+
+<p><strong>Email :</strong> <%= @user.email %></p>
+<p><strong>Description :</strong> <%= @user.description %></p>
+
+<%= link_to "Modifier email / mot de passe", edit_user_registration_path %>
+
+<h2>Événements créés</h2>
+<ul>
+  <% @events.each do |event| %>
+    <li>
+      <%= link_to event.title, event_path(event) %>
+    </li>
+  <% end %>
+</ul>

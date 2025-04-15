@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta content='text/html; charset=UTF-8' http-equiv='Content-Type' />
+  </head>
+  <body>
+    <h1>Nouveau participant à votre événement</h1>
+    <p>
+      Bonjour <%= @admin.first_name %>,
+    </p>
+    <p>
+      Un nouveau participant s'est inscrit à votre événement "<%= @event.title %>".
+    </p>
+    <p>
+      Informations du participant:
+    </p>
+    <ul>
+      <li>Nom: <%= @user.last_name %></li>
+      <li>Prénom: <%= @user.first_name %></li>
+      <li>Email: <%= @user.email %></li>
+    </ul>
+    <p>
+      Vous pouvez consulter la liste complète des participants sur votre espace organisateur.
+    </p>
+    <p>L'équipe Eventbrite-like</p>
+  </body>
+</html>
